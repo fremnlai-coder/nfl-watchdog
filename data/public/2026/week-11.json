@@ -65,16 +65,16 @@
         "game_in_40": 3,
         "skip": 8
       },
-      "recap_covers": 6,
-      "unseen": 2
+      "recap_covers": 7,
+      "unseen": 1
     }
   },
   "package_b_plan": [
     {
       "game_id": "401873066",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873070",
@@ -126,9 +126,9 @@
     },
     {
       "game_id": "401873075",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873069",
@@ -172,8 +172,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "3-5",
-        "away": "2-7"
+        "home": "3-6",
+        "away": "3-7"
       },
       "game_type": "division",
       "primetime": true,
@@ -181,14 +181,14 @@
       "in_sunday_slate": false,
       "live_friendly_nl": false,
       "all22_from_nl": "zo 22 nov, 05:45",
-      "stakes_pre": 3,
+      "stakes_pre": 4,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
-      "teaser": "Onderlinge wedstrijd tussen twee ploegen uit de AFC South.",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "teaser": "AFC South-duel met een hoge waardering voor belang vooraf.",
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873070",
@@ -212,8 +212,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "7-1",
-        "away": "1-7"
+        "home": "8-1",
+        "away": "1-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -253,7 +253,7 @@
       },
       "records_before": {
         "home": "7-2",
-        "away": "3-5"
+        "away": "3-6"
       },
       "game_type": "conference",
       "primetime": false,
@@ -294,8 +294,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "4-5",
-        "away": "1-7"
+        "home": "4-6",
+        "away": "1-8"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -334,7 +334,7 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "6-2",
+        "home": "7-2",
         "away": "3-6"
       },
       "game_type": "conference",
@@ -376,8 +376,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "6-2",
-        "away": "3-6"
+        "home": "7-2",
+        "away": "3-7"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -387,7 +387,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": true,
       "all22_from_nl": "di 24 nov, 22:30",
-      "stakes_pre": 3,
+      "stakes_pre": 2,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -419,7 +419,7 @@
       },
       "records_before": {
         "home": "2-7",
-        "away": "6-2"
+        "away": "6-3"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -458,8 +458,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "3-5",
-        "away": "4-5"
+        "home": "4-5",
+        "away": "4-6"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -498,8 +498,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "0-8",
-        "away": "2-7"
+        "home": "1-8",
+        "away": "2-8"
       },
       "game_type": "conference",
       "primetime": false,
@@ -509,7 +509,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 25 nov, 01:35",
-      "stakes_pre": 1,
+      "stakes_pre": 2,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -541,7 +541,7 @@
       },
       "records_before": {
         "home": "7-2",
-        "away": "4-5"
+        "away": "4-6"
       },
       "game_type": "division",
       "primetime": false,
@@ -556,9 +556,9 @@
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "AFC West-duel met een hoge waardering voor belang vooraf.",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873069",
@@ -582,8 +582,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "5-2-1",
-        "away": "6-2"
+        "home": "5-3-1",
+        "away": "7-2"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -624,8 +624,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "7-1",
-        "away": "6-2"
+        "home": "8-1",
+        "away": "7-2"
       },
       "game_type": "conference",
       "primetime": true,
@@ -636,7 +636,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 25 nov, 05:50",
-      "stakes_pre": 4,
+      "stakes_pre": 5,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -667,8 +667,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "2-5-1",
-        "away": "6-2"
+        "home": "3-5-1",
+        "away": "7-2"
       },
       "game_type": "interconference",
       "primetime": true,

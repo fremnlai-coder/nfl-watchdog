@@ -65,9 +65,9 @@
   "package_b_plan": [
     {
       "game_id": "401873079",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873081",
@@ -77,9 +77,9 @@
     },
     {
       "game_id": "401873080",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873082",
@@ -183,8 +183,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "5-4",
-        "away": "6-3"
+        "home": "6-4",
+        "away": "6-4"
       },
       "game_type": "conference",
       "primetime": true,
@@ -200,9 +200,9 @@
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "Hoog ingeschaald op basis van de situatie vóór deze week.",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873081",
@@ -226,7 +226,7 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "6-2",
+        "home": "7-2",
         "away": "7-2"
       },
       "game_type": "division",
@@ -268,7 +268,7 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "4-5",
+        "home": "4-6",
         "away": "2-7"
       },
       "game_type": "division",
@@ -277,14 +277,14 @@
       "in_sunday_slate": false,
       "live_friendly_nl": false,
       "all22_from_nl": "zo 29 nov, 02:00",
-      "stakes_pre": 3,
+      "stakes_pre": 4,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
-      "teaser": "Bekende tegenstanders: NFC East, twee keer per jaar op het programma.",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "teaser": "NFC East-duel met een hoge waardering voor belang vooraf.",
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873082",
@@ -308,8 +308,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "7-1",
-        "away": "6-2"
+        "home": "8-1",
+        "away": "7-2"
       },
       "game_type": "conference",
       "primetime": true,
@@ -350,7 +350,7 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "6-2",
+        "home": "6-3",
         "away": "7-2"
       },
       "game_type": "conference",
@@ -393,8 +393,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "6-2",
-        "away": "3-5"
+        "home": "7-2",
+        "away": "3-6"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -433,8 +433,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "5-4",
-        "away": "4-5"
+        "home": "6-4",
+        "away": "4-6"
       },
       "game_type": "conference",
       "primetime": false,
@@ -444,11 +444,11 @@
       "in_sunday_slate": true,
       "live_friendly_nl": true,
       "all22_from_nl": "di 1 dec, 22:30",
-      "stakes_pre": 4,
+      "stakes_pre": 3,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
-      "teaser": "Deze ontmoeting scoort vooraf hoog op belang.",
+      "teaser": "Duel binnen de AFC, twee ploegen uit verschillende divisies.",
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
@@ -475,8 +475,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "2-7",
-        "away": "5-2-1"
+        "home": "3-7",
+        "away": "5-3-1"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -484,7 +484,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": true,
       "all22_from_nl": "di 1 dec, 22:30",
-      "stakes_pre": 2,
+      "stakes_pre": 3,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -515,8 +515,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "1-7",
-        "away": "2-7"
+        "home": "1-8",
+        "away": "2-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -555,8 +555,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "6-2",
-        "away": "3-6"
+        "home": "7-2",
+        "away": "3-7"
       },
       "game_type": "conference",
       "primetime": false,
@@ -597,8 +597,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "3-5",
-        "away": "4-5"
+        "home": "3-6",
+        "away": "4-6"
       },
       "game_type": "conference",
       "primetime": false,
@@ -637,8 +637,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "6-2",
-        "away": "1-7"
+        "home": "7-2",
+        "away": "1-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -646,7 +646,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 2 dec, 01:35",
-      "stakes_pre": 3,
+      "stakes_pre": 2,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -677,8 +677,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "3-6",
-        "away": "2-5-1"
+        "home": "3-7",
+        "away": "3-5-1"
       },
       "game_type": "conference",
       "primetime": false,
@@ -719,8 +719,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "7-1",
-        "away": "5-4"
+        "home": "8-1",
+        "away": "6-4"
       },
       "game_type": "division",
       "primetime": false,
@@ -761,8 +761,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "0-8",
-        "away": "5-4"
+        "home": "1-8",
+        "away": "5-5"
       },
       "game_type": "conference",
       "primetime": true,
@@ -772,7 +772,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 2 dec, 05:50",
-      "stakes_pre": 1,
+      "stakes_pre": 2,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -804,7 +804,7 @@
       },
       "records_before": {
         "home": "3-6",
-        "away": "3-5"
+        "away": "4-5"
       },
       "game_type": "division",
       "primetime": true,
