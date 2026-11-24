@@ -183,8 +183,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "8-1",
-        "away": "2-8"
+        "home": "9-1",
+        "away": "3-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -223,7 +223,7 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "7-2",
+        "home": "7-3",
         "away": "6-4"
       },
       "game_type": "division",
@@ -265,8 +265,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "7-2",
-        "away": "1-8"
+        "home": "8-2",
+        "away": "1-9"
       },
       "game_type": "division",
       "primetime": false,
@@ -308,7 +308,7 @@
       },
       "records_before": {
         "home": "6-4",
-        "away": "7-2"
+        "away": "8-2"
       },
       "game_type": "division",
       "primetime": false,
@@ -349,8 +349,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "7-2"
+        "home": "3-8",
+        "away": "7-3"
       },
       "game_type": "division",
       "primetime": false,
@@ -389,8 +389,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "7-2",
-        "away": "4-6"
+        "home": "8-2",
+        "away": "4-7"
       },
       "game_type": "division",
       "primetime": false,
@@ -474,8 +474,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "7-2",
-        "away": "7-2"
+        "home": "7-3",
+        "away": "8-2"
       },
       "game_type": "division",
       "primetime": false,
@@ -518,7 +518,7 @@
       },
       "records_before": {
         "home": "5-5",
-        "away": "1-8"
+        "away": "1-9"
       },
       "game_type": "division",
       "primetime": false,
@@ -557,8 +557,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "3-6",
-        "away": "3-6"
+        "home": "3-7",
+        "away": "3-7"
       },
       "game_type": "division",
       "primetime": false,
@@ -597,8 +597,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "5-3-1",
-        "away": "2-7"
+        "home": "6-3-1",
+        "away": "3-7"
       },
       "game_type": "division",
       "primetime": false,
@@ -637,8 +637,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "8-1"
+        "home": "3-8",
+        "away": "9-1"
       },
       "game_type": "division",
       "primetime": false,
@@ -679,8 +679,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "3-5-1",
-        "away": "4-6"
+        "home": "4-5-1",
+        "away": "5-6"
       },
       "game_type": "division",
       "primetime": false,
@@ -719,7 +719,7 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "4-5",
+        "home": "5-5",
         "away": "3-7"
       },
       "game_type": "division",
@@ -759,8 +759,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "4-6",
-        "away": "6-3"
+        "home": "4-7",
+        "away": "6-4"
       },
       "game_type": "division",
       "primetime": false,
@@ -799,8 +799,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "3-6",
-        "away": "1-8"
+        "home": "4-6",
+        "away": "1-9"
       },
       "game_type": "division",
       "primetime": false,
