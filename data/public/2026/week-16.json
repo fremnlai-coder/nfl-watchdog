@@ -58,8 +58,8 @@
         "game_in_40": 3,
         "skip": 11
       },
-      "recap_covers": 9,
-      "unseen": 2
+      "recap_covers": 10,
+      "unseen": 1
     }
   },
   "package_b_plan": [
@@ -83,9 +83,9 @@
     },
     {
       "game_id": "401873143",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873146",
@@ -131,9 +131,9 @@
     },
     {
       "game_id": "401873149",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873152",
@@ -183,8 +183,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "4-6"
+        "home": "4-7",
+        "away": "5-6"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -223,8 +223,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "8-2",
-        "away": "6-4"
+        "home": "9-2",
+        "away": "6-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -266,8 +266,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "8-2",
-        "away": "9-1"
+        "home": "8-3",
+        "away": "10-1"
       },
       "game_type": "conference",
       "primetime": false,
@@ -309,8 +309,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "6-4",
-        "away": "6-4"
+        "home": "6-5",
+        "away": "7-4"
       },
       "game_type": "division",
       "primetime": true,
@@ -326,9 +326,9 @@
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "Divisieduel in de NFC West dat vooraf hoog scoort op belang.",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873146",
@@ -352,8 +352,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "3-7"
+        "home": "3-8",
+        "away": "3-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -392,8 +392,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "3-8",
-        "away": "7-3"
+        "home": "3-9",
+        "away": "8-3"
       },
       "game_type": "conference",
       "primetime": false,
@@ -432,13 +432,14 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "7-3",
-        "away": "4-5-1"
+        "home": "8-3",
+        "away": "5-5-1"
       },
       "game_type": "conference",
       "primetime": false,
       "tags": [
-        "jouw divisie"
+        "jouw divisie",
+        "indirect belangrijk"
       ],
       "in_sunday_slate": true,
       "live_friendly_nl": false,
@@ -474,8 +475,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "6-4",
-        "away": "5-5"
+        "home": "7-4",
+        "away": "6-5"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -485,7 +486,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "di 29 dec, 09:30",
-      "stakes_pre": 4,
+      "stakes_pre": 5,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -516,8 +517,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "1-9",
-        "away": "1-9"
+        "home": "1-10",
+        "away": "1-10"
       },
       "game_type": "conference",
       "primetime": false,
@@ -527,11 +528,11 @@
       "in_sunday_slate": true,
       "live_friendly_nl": true,
       "all22_from_nl": "di 29 dec, 22:30",
-      "stakes_pre": 3,
+      "stakes_pre": 2,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
-      "teaser": "Duel binnen de AFC, twee ploegen uit verschillende divisies.",
+      "teaser": "Twee ploegen met een verliezend record treffen elkaar.",
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
@@ -558,8 +559,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "3-8"
+        "home": "3-8",
+        "away": "3-9"
       },
       "game_type": "conference",
       "primetime": false,
@@ -600,8 +601,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "3-8",
-        "away": "5-5"
+        "home": "4-8",
+        "away": "6-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -640,8 +641,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "4-7",
-        "away": "6-4"
+        "home": "4-8",
+        "away": "6-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -649,14 +650,14 @@
       "in_sunday_slate": true,
       "live_friendly_nl": true,
       "all22_from_nl": "di 29 dec, 22:30",
-      "stakes_pre": 5,
+      "stakes_pre": 4,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "AFC North-duel met een hoge waardering voor belang vooraf.",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873152",
@@ -680,8 +681,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "4-7",
-        "away": "1-9"
+        "home": "5-7",
+        "away": "1-10"
       },
       "game_type": "conference",
       "primetime": false,
@@ -722,8 +723,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "8-2",
-        "away": "9-1"
+        "home": "8-3",
+        "away": "10-1"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -764,8 +765,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "5-6",
-        "away": "7-3"
+        "home": "5-7",
+        "away": "8-3"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -804,8 +805,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "8-2",
-        "away": "6-3-1"
+        "home": "8-3",
+        "away": "7-3-1"
       },
       "game_type": "conference",
       "primetime": true,

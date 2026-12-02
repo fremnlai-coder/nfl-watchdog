@@ -90,11 +90,11 @@
       "stakes": 0.5645370370370371
     },
     "percentiles": {
-      "excitement": 0.1074,
-      "tension": 0.0644,
-      "volatility": 0.1902,
-      "pace": 0.1043,
-      "stakes": 0.8804
+      "excitement": 0.1145,
+      "tension": 0.0587,
+      "volatility": 0.1872,
+      "pace": 0.1061,
+      "stakes": 0.852
     }
   },
   "401873067": {
@@ -189,11 +189,11 @@
       "stakes": 0.42873456790123454
     },
     "percentiles": {
-      "excitement": 0.0092,
-      "tension": 0.0399,
-      "volatility": 0.1902,
-      "pace": 0.2423,
-      "stakes": 0.5613
+      "excitement": 0.0084,
+      "tension": 0.0363,
+      "volatility": 0.1872,
+      "pace": 0.2486,
+      "stakes": 0.5168
     }
   },
   "401873068": {
@@ -207,7 +207,7 @@
       "home": "5-5",
       "away": "4-7"
     },
-    "watchability": 5,
+    "watchability": 4,
     "player_names": [
       "Fitzgerald",
       "Walker",
@@ -287,11 +287,11 @@
       "stakes": 0.5119753086419753
     },
     "percentiles": {
-      "excitement": 0.8006,
-      "tension": 0.862,
-      "volatility": 0.9877,
-      "pace": 0.911,
-      "stakes": 0.8067
+      "excitement": 0.7961,
+      "tension": 0.8575,
+      "volatility": 0.9888,
+      "pace": 0.905,
+      "stakes": 0.7793
     }
   },
   "401873069": {
@@ -385,11 +385,11 @@
       "stakes": 0.6041666666666667
     },
     "percentiles": {
-      "excitement": 0.5123,
-      "tension": 0.5736,
-      "volatility": 0.4141,
-      "pace": 0.727,
-      "stakes": 0.9172
+      "excitement": 0.5112,
+      "tension": 0.5782,
+      "volatility": 0.4106,
+      "pace": 0.7263,
+      "stakes": 0.8966
     }
   },
   "401873070": {
@@ -488,11 +488,11 @@
       "stakes": 0.41327160493827164
     },
     "percentiles": {
-      "excitement": 0.0031,
-      "tension": 0.1748,
-      "volatility": 0.1902,
-      "pace": 0.592,
-      "stakes": 0.5123
+      "excitement": 0.0028,
+      "tension": 0.1704,
+      "volatility": 0.1872,
+      "pace": 0.595,
+      "stakes": 0.4721
     }
   },
   "401873071": {
@@ -585,11 +585,11 @@
       "stakes": 0.4475308641975309
     },
     "percentiles": {
-      "excitement": 0.0951,
-      "tension": 0.3957,
-      "volatility": 0.1902,
-      "pace": 0.4264,
-      "stakes": 0.6319
+      "excitement": 0.0978,
+      "tension": 0.3939,
+      "volatility": 0.1872,
+      "pace": 0.433,
+      "stakes": 0.5922
     }
   },
   "401873072": {
@@ -683,11 +683,11 @@
       "stakes": 0.4475308641975309
     },
     "percentiles": {
-      "excitement": 0.3528,
-      "tension": 0.5184,
-      "volatility": 0.6074,
-      "pace": 0.4264,
-      "stakes": 0.6319
+      "excitement": 0.3603,
+      "tension": 0.5223,
+      "volatility": 0.6201,
+      "pace": 0.433,
+      "stakes": 0.5922
     }
   },
   "401873073": {
@@ -782,11 +782,11 @@
       "stakes": 0.3526543209876543
     },
     "percentiles": {
-      "excitement": 0.0337,
-      "tension": 0.1135,
-      "volatility": 0.1902,
-      "pace": 0.9877,
-      "stakes": 0.2853
+      "excitement": 0.0363,
+      "tension": 0.1089,
+      "volatility": 0.1872,
+      "pace": 0.9888,
+      "stakes": 0.2654
     }
   },
   "401873074": {
@@ -876,11 +876,11 @@
       "stakes": 0.36876543209876544
     },
     "percentiles": {
-      "excitement": 0.6656,
-      "tension": 0.6288,
-      "volatility": 0.4141,
-      "pace": 0.592,
-      "stakes": 0.316
+      "excitement": 0.662,
+      "tension": 0.6285,
+      "volatility": 0.4106,
+      "pace": 0.595,
+      "stakes": 0.2933
     }
   },
   "401873075": {
@@ -978,11 +978,11 @@
       "stakes": 0.5851234567901235
     },
     "percentiles": {
-      "excitement": 0.1012,
-      "tension": 0.3773,
-      "volatility": 0.1902,
-      "pace": 0.727,
-      "stakes": 0.8926
+      "excitement": 0.1034,
+      "tension": 0.3771,
+      "volatility": 0.1872,
+      "pace": 0.7263,
+      "stakes": 0.8743
     }
   },
   "401873076": {
@@ -1074,11 +1074,11 @@
       "stakes": 0.3938271604938272
     },
     "percentiles": {
-      "excitement": 0.4632,
-      "tension": 0.5491,
-      "volatility": 0.546,
-      "pace": 0.592,
-      "stakes": 0.4325
+      "excitement": 0.4665,
+      "tension": 0.5503,
+      "volatility": 0.5559,
+      "pace": 0.595,
+      "stakes": 0.3994
     }
   },
   "401873077": {
@@ -1173,11 +1173,11 @@
       "stakes": 0.6891975308641977
     },
     "percentiles": {
-      "excitement": 0.1564,
-      "tension": 0.0828,
-      "volatility": 0.1902,
-      "pace": 0.2423,
-      "stakes": 0.9663
+      "excitement": 0.1592,
+      "tension": 0.0754,
+      "volatility": 0.1872,
+      "pace": 0.2486,
+      "stakes": 0.9525
     }
   },
   "401873078": {
@@ -1274,11 +1274,11 @@
       "stakes": 0.47885802469135813
     },
     "percentiles": {
-      "excitement": 0.9847,
-      "tension": 0.954,
-      "volatility": 0.8067,
-      "pace": 0.727,
-      "stakes": 0.7147
+      "excitement": 0.986,
+      "tension": 0.9525,
+      "volatility": 0.8073,
+      "pace": 0.7263,
+      "stakes": 0.6899
     }
   }
 }

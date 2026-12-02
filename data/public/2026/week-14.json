@@ -73,6 +73,12 @@
       "runtime_minutes": 0
     },
     {
+      "game_id": "401873119",
+      "format_advice": "full",
+      "format_reason": "own_team",
+      "runtime_minutes": 125
+    },
+    {
       "game_id": "401873110",
       "format_advice": "skip",
       "format_reason": "quota_full",
@@ -127,12 +133,6 @@
       "runtime_minutes": 0
     },
     {
-      "game_id": "401873119",
-      "format_advice": "full",
-      "format_reason": "own_team",
-      "runtime_minutes": 125
-    },
-    {
       "game_id": "401873120",
       "format_advice": "game_in_40",
       "format_reason": "own_team_degraded",
@@ -140,15 +140,15 @@
     },
     {
       "game_id": "401873121",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
-    },
-    {
-      "game_id": "401873122",
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
+    },
+    {
+      "game_id": "401873122",
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873123",
@@ -180,8 +180,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "5-5",
-        "away": "7-3"
+        "home": "6-5",
+        "away": "8-3"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -200,6 +200,48 @@
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
+    },
+    {
+      "game_id": "401873119",
+      "season": 2026,
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00.000Z",
+      "kickoff_nl": "zo 13 dec, 19:00",
+      "slot": "Zondag vroeg",
+      "is_international": false,
+      "venue": "Cincinnati",
+      "home": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
+        "conference": "AFC",
+        "division": "AFC North"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
+        "conference": "AFC",
+        "division": "AFC West"
+      },
+      "records_before": {
+        "home": "8-3",
+        "away": "8-3"
+      },
+      "game_type": "conference",
+      "primetime": false,
+      "tags": [
+        "own_team"
+      ],
+      "in_sunday_slate": true,
+      "live_friendly_nl": true,
+      "all22_from_nl": "di 15 dec, 22:30",
+      "stakes_pre": 5,
+      "watchability": null,
+      "hints_ready": false,
+      "outcome_ready": false,
+      "teaser": "Een wedstrijd met een hoge waardering voor belang vooraf.",
+      "format_advice": "full",
+      "format_reason": "own_team",
+      "runtime_minutes": 125
     },
     {
       "game_id": "401873110",
@@ -223,8 +265,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "6-4",
-        "away": "3-7"
+        "home": "6-5",
+        "away": "3-8"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -263,8 +305,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "8-2",
-        "away": "1-9"
+        "home": "8-3",
+        "away": "1-10"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -305,8 +347,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "1-9",
-        "away": "8-2"
+        "home": "1-10",
+        "away": "9-2"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -347,8 +389,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "3-8",
-        "away": "8-2"
+        "home": "4-8",
+        "away": "8-3"
       },
       "game_type": "conference",
       "primetime": false,
@@ -389,8 +431,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "3-7",
-        "away": "3-8"
+        "home": "4-7",
+        "away": "3-9"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -429,8 +471,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "4-5-1",
-        "away": "4-6"
+        "home": "5-5-1",
+        "away": "5-6"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -469,8 +511,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "5-5",
-        "away": "3-7"
+        "home": "6-5",
+        "away": "3-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -509,8 +551,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "4-7",
-        "away": "3-7"
+        "home": "4-8",
+        "away": "3-8"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -549,8 +591,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "4-7",
-        "away": "1-9"
+        "home": "5-7",
+        "away": "1-10"
       },
       "game_type": "division",
       "primetime": false,
@@ -568,48 +610,6 @@
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
-    },
-    {
-      "game_id": "401873119",
-      "season": 2026,
-      "week": 14,
-      "kickoff_utc": "2026-12-13T21:25:00.000Z",
-      "kickoff_nl": "zo 13 dec, 22:25",
-      "slot": "Zondag laat",
-      "is_international": false,
-      "venue": "Cincinnati",
-      "home": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
-        "conference": "AFC",
-        "division": "AFC North"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
-        "conference": "AFC",
-        "division": "AFC West"
-      },
-      "records_before": {
-        "home": "7-3",
-        "away": "8-2"
-      },
-      "game_type": "conference",
-      "primetime": false,
-      "tags": [
-        "own_team"
-      ],
-      "in_sunday_slate": true,
-      "live_friendly_nl": false,
-      "all22_from_nl": "wo 16 dec, 01:55",
-      "stakes_pre": 5,
-      "watchability": null,
-      "hints_ready": false,
-      "outcome_ready": false,
-      "teaser": "Een wedstrijd met een hoge waardering voor belang vooraf.",
-      "format_advice": "full",
-      "format_reason": "own_team",
-      "runtime_minutes": 125
     },
     {
       "game_id": "401873120",
@@ -633,8 +633,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "9-1",
-        "away": "6-4"
+        "home": "10-1",
+        "away": "7-4"
       },
       "game_type": "division",
       "primetime": false,
@@ -675,8 +675,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "6-4",
-        "away": "6-3-1"
+        "home": "6-5",
+        "away": "7-3-1"
       },
       "game_type": "conference",
       "primetime": false,
@@ -687,14 +687,14 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 16 dec, 01:55",
-      "stakes_pre": 5,
+      "stakes_pre": 4,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "Een wedstrijd met een hoge waardering voor belang vooraf.",
-      "format_advice": "game_in_40",
-      "format_reason": "quality",
-      "runtime_minutes": 40
+      "format_advice": "skip",
+      "format_reason": "quota_full",
+      "runtime_minutes": 0
     },
     {
       "game_id": "401873122",
@@ -718,8 +718,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "6-4",
-        "away": "9-1"
+        "home": "6-5",
+        "away": "10-1"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -735,9 +735,9 @@
       "hints_ready": false,
       "outcome_ready": false,
       "teaser": "Een wedstrijd met een hoge waardering voor belang vooraf.",
-      "format_advice": "skip",
-      "format_reason": "quota_full",
-      "runtime_minutes": 0
+      "format_advice": "game_in_40",
+      "format_reason": "quality",
+      "runtime_minutes": 40
     },
     {
       "game_id": "401873123",
@@ -761,8 +761,8 @@
         "division": "AFC North"
       },
       "records_before": {
-        "home": "7-3",
-        "away": "6-4"
+        "home": "8-3",
+        "away": "7-4"
       },
       "game_type": "conference",
       "primetime": true,
