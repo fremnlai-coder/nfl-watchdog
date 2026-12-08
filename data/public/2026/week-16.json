@@ -183,8 +183,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "4-7",
-        "away": "5-6"
+        "home": "4-8",
+        "away": "5-7"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -223,8 +223,8 @@
         "division": "NFC North"
       },
       "records_before": {
-        "home": "9-2",
-        "away": "6-5"
+        "home": "10-2",
+        "away": "7-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -266,8 +266,8 @@
         "division": "AFC East"
       },
       "records_before": {
-        "home": "8-3",
-        "away": "10-1"
+        "home": "9-3",
+        "away": "10-2"
       },
       "game_type": "conference",
       "primetime": false,
@@ -309,8 +309,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "6-5",
-        "away": "7-4"
+        "home": "7-5",
+        "away": "7-5"
       },
       "game_type": "division",
       "primetime": true,
@@ -352,8 +352,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "3-8",
-        "away": "3-8"
+        "home": "3-9",
+        "away": "4-8"
       },
       "game_type": "division",
       "primetime": false,
@@ -393,7 +393,7 @@
       },
       "records_before": {
         "home": "3-9",
-        "away": "8-3"
+        "away": "8-4"
       },
       "game_type": "conference",
       "primetime": false,
@@ -432,14 +432,13 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "8-3",
-        "away": "5-5-1"
+        "home": "9-3",
+        "away": "5-6-1"
       },
       "game_type": "conference",
       "primetime": false,
       "tags": [
-        "jouw divisie",
-        "indirect belangrijk"
+        "jouw divisie"
       ],
       "in_sunday_slate": true,
       "live_friendly_nl": false,
@@ -475,8 +474,8 @@
         "division": "NFC South"
       },
       "records_before": {
-        "home": "7-4",
-        "away": "6-5"
+        "home": "8-4",
+        "away": "6-6"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -486,7 +485,7 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "di 29 dec, 09:30",
-      "stakes_pre": 5,
+      "stakes_pre": 4,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
@@ -517,8 +516,8 @@
         "division": "AFC West"
       },
       "records_before": {
-        "home": "1-10",
-        "away": "1-10"
+        "home": "1-11",
+        "away": "1-11"
       },
       "game_type": "conference",
       "primetime": false,
@@ -559,8 +558,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "3-8",
-        "away": "3-9"
+        "home": "3-9",
+        "away": "4-9"
       },
       "game_type": "conference",
       "primetime": false,
@@ -602,7 +601,7 @@
       },
       "records_before": {
         "home": "4-8",
-        "away": "6-5"
+        "away": "7-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -642,7 +641,7 @@
       },
       "records_before": {
         "home": "4-8",
-        "away": "6-5"
+        "away": "7-5"
       },
       "game_type": "division",
       "primetime": false,
@@ -682,7 +681,7 @@
       },
       "records_before": {
         "home": "5-7",
-        "away": "1-10"
+        "away": "2-10"
       },
       "game_type": "conference",
       "primetime": false,
@@ -692,11 +691,11 @@
       "in_sunday_slate": true,
       "live_friendly_nl": false,
       "all22_from_nl": "wo 30 dec, 01:35",
-      "stakes_pre": 2,
+      "stakes_pre": 3,
       "watchability": null,
       "hints_ready": false,
       "outcome_ready": false,
-      "teaser": "Twee ploegen met een verliezend record treffen elkaar.",
+      "teaser": "Duel binnen de AFC, twee ploegen uit verschillende divisies.",
       "format_advice": "skip",
       "format_reason": "quota_full",
       "runtime_minutes": 0
@@ -723,8 +722,8 @@
         "division": "NFC West"
       },
       "records_before": {
-        "home": "8-3",
-        "away": "10-1"
+        "home": "9-3",
+        "away": "11-1"
       },
       "game_type": "interconference",
       "primetime": false,
@@ -765,8 +764,8 @@
         "division": "AFC South"
       },
       "records_before": {
-        "home": "5-7",
-        "away": "8-3"
+        "home": "5-8",
+        "away": "8-4"
       },
       "game_type": "interconference",
       "primetime": true,
@@ -805,8 +804,8 @@
         "division": "NFC East"
       },
       "records_before": {
-        "home": "8-3",
-        "away": "7-3-1"
+        "home": "9-3",
+        "away": "7-4-1"
       },
       "game_type": "conference",
       "primetime": true,
